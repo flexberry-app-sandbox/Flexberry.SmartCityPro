@@ -1,0 +1,5 @@
+startClassName: Район
+startMultiplicity: 1
+endClassName: Здание
+endMultiplicity: '*'
+storage: Район

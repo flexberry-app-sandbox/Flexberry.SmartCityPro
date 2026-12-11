@@ -1,0 +1,32 @@
+name: ЗданиеE
+properties:
+  - name: Номер
+    caption: Номер
+  - name: Адрес
+    caption: Адрес
+  - name: КолвоЭтажей
+    caption: Колво этажей
+  - name: Площадь
+    caption: Площадь
+  - name: КадастрЦена
+    caption: Кадастр цена
+  - name: ЕстьЛифт
+    caption: Есть лифт
+  - name: ДатаВвода
+    caption: Дата ввода
+  - name: Тип
+    caption: Тип
+  - name: Паспорт
+    caption: Паспорт
+  - name: Район
+    caption: Район
+    isMaster: true
+    lookupType: standard
+    masterPropertyName: Название
+  - name: Район.Название
+    caption: Название
+    visible: false
+details:
+  - name: Помещение
+    viewName: ПомещениеE
+    caption: Помещение

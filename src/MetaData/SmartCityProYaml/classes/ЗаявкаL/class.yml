@@ -1,0 +1,12 @@
+name: ЗаявкаL
+stereotype: «listform»
+description: Заявка
+caption: Заявка
+formViews:
+  - name: listview
+    viewName: ЗаявкаL
+    viewClassName: Заявка
+    dataObjectTypes:
+      - className: Заявка
+        newContainerName: ЗаявкаE
+        editContainerName: ЗаявкаE

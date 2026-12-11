@@ -1,0 +1,5 @@
+startClassName: Помещение
+startMultiplicity: 1
+endClassName: Житель
+endMultiplicity: '*'
+storage: Помещение

@@ -1,0 +1,8 @@
+name: РайонE
+stereotype: «editform»
+description: Район
+caption: Район
+formViews:
+  - name: editview
+    viewName: РайонE
+    viewClassName: Район

@@ -1,0 +1,8 @@
+name: ЗданиеE
+stereotype: «editform»
+description: Здание
+caption: Здание
+formViews:
+  - name: editview
+    viewName: ЗданиеE
+    viewClassName: Здание

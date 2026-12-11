@@ -1,0 +1,121 @@
+diagramType: CAD
+name: SmartCityDiagram
+primitives:
+  - type: CADClass
+    caseName: ТипЗдания
+    position: 13, 23
+    size: 124, 104
+    font: DejaVu Sans 9pt
+  - type: CADClass
+    caseName: СтатусПомещ
+    position: 10, 143
+    size: 117, 91
+    font: DejaVu Sans 9pt
+  - type: CADClass
+    caseName: Приоритет
+    position: 0, 273
+    size: 115, 104
+    font: DejaVu Sans 9pt
+  - type: CADClass
+    caseName: Здание
+    position: 600, 23
+    size: 171, 184
+    font: DejaVu Sans 9pt
+  - type: CADClass
+    caseName: Город
+    position: 190, 28
+    size: 188, 131
+    font: DejaVu Sans 9pt
+  - type: CADClass
+    caseName: Район
+    position: 440, 28
+    size: 137, 104
+    font: DejaVu Sans 9pt
+  - type: CADClass
+    caseName: Заявка
+    position: 690, 453
+    size: 181, 144
+    font: DejaVu Sans 9pt
+  - type: CADClass
+    caseName: Помещение
+    position: 555, 268
+    size: 165, 144
+    font: DejaVu Sans 9pt
+  - type: CADClass
+    caseName: Персона
+    position: 846, 38
+    size: 128, 91
+    font: DejaVu Sans 9pt
+  - type: CADClass
+    caseName: Житель
+    position: 766, 278
+    size: 166, 91
+    font: DejaVu Sans 9pt
+  - type: CADClass
+    caseName: Инженер
+    position: 966, 278
+    size: 146, 91
+    font: DejaVu Sans 9pt
+  - type: Composition
+    startPrimitive: Здание
+    endPrimitive: Помещение
+    points:
+      - 690, 50
+      - 637, 300
+    font: DejaVu Sans 9pt
+  - type: Inheritance
+    startPrimitive: Персона
+    endPrimitive: Житель
+    points:
+      - 910, 70
+      - 849, 313
+    font: DejaVu Sans 9pt
+  - type: Inheritance
+    startPrimitive: Персона
+    endPrimitive: Инженер
+    points:
+      - 910, 70
+      - 1039, 313
+    font: DejaVu Sans 9pt
+  - type: Association
+    startPrimitive: Помещение
+    endPrimitive: Житель
+    points:
+      - 640, 300
+      - 849, 313
+    font: DejaVu Sans 9pt
+  - type: Association
+    startPrimitive: Здание
+    endPrimitive: Заявка
+    points:
+      - 690, 190
+      - 780, 495
+    font: DejaVu Sans 9pt
+  - type: Association
+    startPrimitive: Житель
+    endPrimitive: Заявка
+    points:
+      - 850, 310
+      - 780, 495
+    font: DejaVu Sans 9pt
+  - type: Association
+    startPrimitive: Инженер
+    endPrimitive: Заявка
+    points:
+      - 1040, 310
+      - 780, 495
+    font: DejaVu Sans 9pt
+  - type: Association
+    startPrimitive: Город
+    endPrimitive: Район
+    points:
+      - 280, 70
+      - 508, 71
+    font: DejaVu Sans 9pt
+  - type: Association
+    startPrimitive: Район
+    endPrimitive: Здание
+    points:
+      - 510, 80
+      - 685, 80
+    font: DejaVu Sans 9pt

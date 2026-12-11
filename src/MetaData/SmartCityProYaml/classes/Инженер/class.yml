@@ -1,0 +1,16 @@
+name: Инженер
+description: Инженер
+caption: Инженер
+attributes:
+  - name: Разряд
+    type: int
+    order: 1
+    isNullable: true
+  - name: Ставка
+    type: decimal
+    order: 2
+    isNullable: true
+  - name: НаДежурстве
+    type: bool
+    order: 3
+    isNullable: true

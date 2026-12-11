@@ -1,0 +1,22 @@
+name: ЗаявкаL
+properties:
+  - name: Тема
+    caption: Тема
+  - name: Описание
+    caption: Описание
+  - name: ДатаСоздания
+    caption: Дата создания
+  - name: Срочная
+    caption: Срочная
+  - name: Смета
+    caption: Смета
+  - name: Важность
+    caption: Важность
+  - name: Решена
+    caption: Решена
+  - name: Здание.Адрес
+    caption: Адрес
+  - name: Житель.Email
+    caption: Email
+  - name: Инженер.ФИО
+    caption: ФИО

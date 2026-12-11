@@ -1,0 +1,20 @@
+name: Район
+description: Район
+caption: Район
+attributes:
+  - name: Название
+    type: string
+    order: 1
+    isNullable: true
+  - name: Индекс
+    type: string
+    order: 2
+    isNullable: true
+  - name: Площадь
+    type: double
+    order: 3
+    isNullable: true
+  - name: Население
+    type: int
+    order: 4
+    isNullable: true

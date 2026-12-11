@@ -1,0 +1,18 @@
+name: РайонE
+properties:
+  - name: Название
+    caption: Название
+  - name: Индекс
+    caption: Индекс
+  - name: Площадь
+    caption: Площадь
+  - name: Население
+    caption: Население
+  - name: Город
+    caption: Город
+    isMaster: true
+    lookupType: standard
+    masterPropertyName: Наименование
+  - name: Город.Наименование
+    caption: Наименование
+    visible: false

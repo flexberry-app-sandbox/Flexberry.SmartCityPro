@@ -1,0 +1,14 @@
+name: ИнженерE
+properties:
+  - name: Разряд
+    caption: Разряд
+  - name: Ставка
+    caption: Ставка
+  - name: НаДежурстве
+    caption: На дежурстве
+  - name: ФИО
+    caption: ФИО
+  - name: Телефон
+    caption: Телефон
+  - name: Активен
+    caption: Активен

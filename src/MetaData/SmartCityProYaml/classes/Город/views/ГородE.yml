@@ -1,0 +1,14 @@
+name: ГородE
+properties:
+  - name: Наименование
+    caption: Наименование
+  - name: Площадь
+    caption: Площадь
+  - name: Население
+    caption: Население
+  - name: Бюджет
+    caption: Бюджет
+  - name: Столица
+    caption: Столица
+  - name: ДатаОснования
+    caption: Дата основания

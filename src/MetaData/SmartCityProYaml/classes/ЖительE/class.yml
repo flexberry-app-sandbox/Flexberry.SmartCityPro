@@ -1,0 +1,8 @@
+name: ЖительE
+stereotype: «editform»
+description: Житель
+caption: Житель
+formViews:
+  - name: editview
+    viewName: ЖительE
+    viewClassName: Житель

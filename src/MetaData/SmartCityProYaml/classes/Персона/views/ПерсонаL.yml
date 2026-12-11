@@ -1,0 +1,8 @@
+name: ПерсонаL
+properties:
+  - name: ФИО
+    caption: ФИО
+  - name: Телефон
+    caption: Телефон
+  - name: Активен
+    caption: Активен

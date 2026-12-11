@@ -1,0 +1,40 @@
+name: ЗаявкаE
+properties:
+  - name: Тема
+    caption: Тема
+  - name: Описание
+    caption: Описание
+  - name: ДатаСоздания
+    caption: Дата создания
+  - name: Срочная
+    caption: Срочная
+  - name: Смета
+    caption: Смета
+  - name: Важность
+    caption: Важность
+  - name: Решена
+    caption: Решена
+  - name: Здание
+    caption: Здание
+    isMaster: true
+    lookupType: standard
+    masterPropertyName: Адрес
+  - name: Здание.Адрес
+    caption: Адрес
+    visible: false
+  - name: Житель
+    caption: Житель
+    isMaster: true
+    lookupType: standard
+    masterPropertyName: Email
+  - name: Житель.Email
+    caption: Email
+    visible: false
+  - name: Инженер
+    caption: Инженер
+    isMaster: true
+    lookupType: standard
+    masterPropertyName: ФИО
+  - name: Инженер.ФИО
+    caption: ФИО
+    visible: false

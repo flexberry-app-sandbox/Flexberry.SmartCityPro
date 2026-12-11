@@ -1,0 +1,12 @@
+name: ЗданиеL
+stereotype: «listform»
+description: Здание
+caption: Здание
+formViews:
+  - name: listview
+    viewName: ЗданиеL
+    viewClassName: Здание
+    dataObjectTypes:
+      - className: Здание
+        newContainerName: ЗданиеE
+        editContainerName: ЗданиеE

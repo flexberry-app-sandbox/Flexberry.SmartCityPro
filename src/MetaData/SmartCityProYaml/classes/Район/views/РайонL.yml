@@ -1,0 +1,12 @@
+name: РайонL
+properties:
+  - name: Название
+    caption: Название
+  - name: Индекс
+    caption: Индекс
+  - name: Площадь
+    caption: Площадь
+  - name: Население
+    caption: Население
+  - name: Город.Наименование
+    caption: Наименование

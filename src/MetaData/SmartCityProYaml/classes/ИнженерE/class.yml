@@ -1,0 +1,8 @@
+name: ИнженерE
+stereotype: «editform»
+description: Инженер
+caption: Инженер
+formViews:
+  - name: editview
+    viewName: ИнженерE
+    viewClassName: Инженер

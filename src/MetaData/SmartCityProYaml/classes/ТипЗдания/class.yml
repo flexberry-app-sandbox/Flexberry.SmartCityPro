@@ -1,0 +1,17 @@
+name: ТипЗдания
+stereotype: «enumeration»
+description: Тип здания
+caption: Тип здания
+attributes:
+  - name: Жилое
+    order: 1
+    isNullable: true
+  - name: Коммерческое
+    order: 2
+    isNullable: true
+  - name: Промышленное
+    order: 3
+    isNullable: true
+  - name: Социальное
+    order: 4
+    isNullable: true

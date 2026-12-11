@@ -1,0 +1,36 @@
+name: Заявка
+description: Заявка
+caption: Заявка
+attributes:
+  - name: Тема
+    type: string
+    order: 1
+    isNullable: true
+  - name: Описание
+    type: string
+    order: 2
+    isNullable: true
+  - name: ДатаСоздания
+    type: DateTime
+    order: 3
+    isNullable: true
+  - name: Срочная
+    type: bool
+    order: 4
+    isNullable: true
+  - name: Смета
+    type: decimal
+    order: 5
+    isNullable: true
+  - name: Важность
+    type: Приоритет
+    order: 6
+    isNullable: true
+  - name: Решена
+    type: bool
+    order: 7
+    isNullable: true
+methods:
+  - name: ЗакрытьЗаявку
+    returnType: bool
+    typeAccessModifier: none

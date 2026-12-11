@@ -1,0 +1,63 @@
+diagramType: CAD
+name: SmartCityPro
+primitives:
+  - type: CADClass
+    caseName: ГородE
+    position: 150, 210
+    font: DejaVu Sans 9pt
+  - type: CADClass
+    caseName: ГородL
+    position: 450, 210
+    font: DejaVu Sans 9pt
+  - type: CADClass
+    caseName: РайонE
+    position: 150, 270
+    font: DejaVu Sans 9pt
+  - type: CADClass
+    caseName: РайонL
+    position: 450, 270
+    font: DejaVu Sans 9pt
+  - type: CADClass
+    caseName: ЗаявкаE
+    position: 150, 330
+    font: DejaVu Sans 9pt
+  - type: CADClass
+    caseName: ЗаявкаL
+    position: 450, 330
+    font: DejaVu Sans 9pt
+  - type: CADClass
+    caseName: ПерсонаE
+    position: 150, 390
+    font: DejaVu Sans 9pt
+  - type: CADClass
+    caseName: ПерсонаL
+    position: 450, 390
+    font: DejaVu Sans 9pt
+  - type: CADClass
+    caseName: ЖительE
+    position: 150, 450
+    font: DejaVu Sans 9pt
+  - type: CADClass
+    caseName: ЖительL
+    position: 450, 450
+    font: DejaVu Sans 9pt
+  - type: CADClass
+    caseName: ИнженерE
+    position: 150, 510
+    font: DejaVu Sans 9pt
+  - type: CADClass
+    caseName: ИнженерL
+    position: 450, 510
+    font: DejaVu Sans 9pt
+  - type: CADClass
+    caseName: ЗданиеE
+    position: 150, 570
+    font: DejaVu Sans 9pt
+  - type: CADClass
+    caseName: ЗданиеL
+    position: 450, 570
+    font: DejaVu Sans 9pt
+  - type: CADClass
+    caseName: SmartCityPro
+    position: 300, 150
+    font: DejaVu Sans 9pt

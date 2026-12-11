@@ -1,0 +1,14 @@
+name: СтатусПомещ
+stereotype: «enumeration»
+description: Статус помещ
+caption: Статус помещ
+attributes:
+  - name: Свободно
+    order: 1
+    isNullable: true
+  - name: Занято
+    order: 2
+    isNullable: true
+  - name: Ремонт
+    order: 3
+    isNullable: true

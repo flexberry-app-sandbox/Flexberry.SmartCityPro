@@ -1,0 +1,8 @@
+name: ГородE
+stereotype: «editform»
+description: Город
+caption: Город
+formViews:
+  - name: editview
+    viewName: ГородE
+    viewClassName: Город

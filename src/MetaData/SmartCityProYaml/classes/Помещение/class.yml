@@ -1,0 +1,32 @@
+name: Помещение
+description: Помещение
+caption: Помещение
+attributes:
+  - name: Номер
+    type: int
+    order: 1
+    isNullable: true
+  - name: Этаж
+    type: int
+    order: 2
+    isNullable: true
+  - name: Комнат
+    type: int
+    order: 3
+    isNullable: true
+  - name: Площадь
+    type: double
+    order: 4
+    isNullable: true
+  - name: Тариф
+    type: decimal
+    order: 5
+    isNullable: true
+  - name: Приватиз
+    type: bool
+    order: 6
+    isNullable: true
+  - name: Статус
+    type: СтатусПомещ
+    order: 7
+    isNullable: true

@@ -1,0 +1,12 @@
+name: ГородL
+stereotype: «listform»
+description: Город
+caption: Город
+formViews:
+  - name: listview
+    viewName: ГородL
+    viewClassName: Город
+    dataObjectTypes:
+      - className: Город
+        newContainerName: ГородE
+        editContainerName: ГородE

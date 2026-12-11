@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.30611.23
+MinimumVisualStudioVersion = 15.0.26124.0
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartCityPro.Objects", "Objects/SmartCityPro.Objects.csproj", "814bdb53-eb02-486d-8356-55f82bcea5f0"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartCityPro.Tests", "Tests/SmartCityPro.Tests.csproj", "15327cfc-d48e-4b41-8196-14a12d7e3cbe"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartCityPro.ODataBackend", "ODataBackend/SmartCityPro.ODataBackend.csproj", "61b56562-2eb6-4245-894b-2bfea7404648"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartCityPro.IntegrationTests", "IntegrationTests/SmartCityPro.IntegrationTests.csproj", "5cb80ee1-4311-48fc-9d63-5ab7cbdf7461"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+Debug|Any CPU = Debug|Any CPU
+Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		814bdb53-eb02-486d-8356-55f82bcea5f0.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		814bdb53-eb02-486d-8356-55f82bcea5f0.Debug|Any CPU.Build.0 = Debug|Any CPU
+		814bdb53-eb02-486d-8356-55f82bcea5f0.Release|Any CPU.ActiveCfg = Release|Any CPU
+		814bdb53-eb02-486d-8356-55f82bcea5f0.Release|Any CPU.Build.0 = Release|Any CPU
+		15327cfc-d48e-4b41-8196-14a12d7e3cbe.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		15327cfc-d48e-4b41-8196-14a12d7e3cbe.Debug|Any CPU.Build.0 = Debug|Any CPU
+		15327cfc-d48e-4b41-8196-14a12d7e3cbe.Release|Any CPU.ActiveCfg = Release|Any CPU
+		15327cfc-d48e-4b41-8196-14a12d7e3cbe.Release|Any CPU.Build.0 = Release|Any CPU
+		61b56562-2eb6-4245-894b-2bfea7404648.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		61b56562-2eb6-4245-894b-2bfea7404648.Debug|Any CPU.Build.0 = Debug|Any CPU
+		61b56562-2eb6-4245-894b-2bfea7404648.Release|Any CPU.ActiveCfg = Release|Any CPU
+		61b56562-2eb6-4245-894b-2bfea7404648.Release|Any CPU.Build.0 = Release|Any CPU
+		5cb80ee1-4311-48fc-9d63-5ab7cbdf7461.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		5cb80ee1-4311-48fc-9d63-5ab7cbdf7461.Debug|Any CPU.Build.0 = Debug|Any CPU
+		5cb80ee1-4311-48fc-9d63-5ab7cbdf7461.Release|Any CPU.ActiveCfg = Release|Any CPU
+		5cb80ee1-4311-48fc-9d63-5ab7cbdf7461.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

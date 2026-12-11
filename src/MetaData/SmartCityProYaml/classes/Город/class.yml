@@ -1,0 +1,28 @@
+name: Город
+description: Город
+caption: Город
+attributes:
+  - name: Наименование
+    type: string
+    order: 1
+    isNullable: true
+  - name: Площадь
+    type: double
+    order: 2
+    isNullable: true
+  - name: Население
+    type: int
+    order: 3
+    isNullable: true
+  - name: Бюджет
+    type: decimal
+    order: 4
+    isNullable: true
+  - name: Столица
+    type: bool
+    order: 5
+    isNullable: true
+  - name: ДатаОснования
+    type: DateTime
+    order: 6
+    isNullable: true

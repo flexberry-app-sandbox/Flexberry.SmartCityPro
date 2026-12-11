@@ -1,0 +1,1 @@
+docker-compose -p smartcitypro-java up -d

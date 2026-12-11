@@ -1,0 +1,12 @@
+name: ПерсонаL
+stereotype: «listform»
+description: Персона
+caption: Персона
+formViews:
+  - name: listview
+    viewName: ПерсонаL
+    viewClassName: Персона
+    dataObjectTypes:
+      - className: Персона
+        newContainerName: ПерсонаE
+        editContainerName: ПерсонаE

@@ -1,0 +1,16 @@
+name: ЖительL
+properties:
+  - name: ДатаЗаезда
+    caption: Дата заезда
+  - name: Льготник
+    caption: Льготник
+  - name: Email
+    caption: Email
+  - name: ФИО
+    caption: ФИО
+  - name: Телефон
+    caption: Телефон
+  - name: Активен
+    caption: Активен
+  - name: Помещение.Номер
+    caption: Номер

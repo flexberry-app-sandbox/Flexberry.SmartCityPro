@@ -1,0 +1,7 @@
+lookups:
+  - propertyName: Здание
+    containerName: ЗданиеL
+  - propertyName: Житель
+    containerName: ЖительL
+  - propertyName: Инженер
+    containerName: ИнженерL

@@ -1,0 +1,44 @@
+name: Здание
+description: Здание
+caption: Здание
+attributes:
+  - name: Номер
+    type: int
+    order: 1
+    isNullable: true
+  - name: Адрес
+    type: string
+    order: 2
+    isNullable: true
+  - name: КолвоЭтажей
+    type: int
+    order: 3
+    isNullable: true
+  - name: Площадь
+    type: double
+    order: 4
+    isNullable: true
+  - name: КадастрЦена
+    type: decimal
+    order: 5
+    isNullable: true
+  - name: ЕстьЛифт
+    type: bool
+    order: 6
+    isNullable: true
+  - name: ДатаВвода
+    type: DateTime
+    order: 7
+    isNullable: true
+  - name: Тип
+    type: ТипЗдания
+    order: 8
+    isNullable: true
+  - name: Паспорт
+    type: WebFile
+    order: 9
+    isNullable: true
+methods:
+  - name: РасчетИзноса
+    returnType: double
+    typeAccessModifier: none

@@ -1,0 +1,12 @@
+name: РайонL
+stereotype: «listform»
+description: Район
+caption: Район
+formViews:
+  - name: listview
+    viewName: РайонL
+    viewClassName: Район
+    dataObjectTypes:
+      - className: Район
+        newContainerName: РайонE
+        editContainerName: РайонE

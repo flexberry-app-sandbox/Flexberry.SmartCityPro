@@ -1,0 +1,22 @@
+containers:
+  - className: ГородL
+    menuPath: SmartCityPro
+    caption: Город
+  - className: РайонL
+    menuPath: SmartCityPro
+    caption: Район
+  - className: ЗаявкаL
+    menuPath: SmartCityPro
+    caption: Заявка
+  - className: ПерсонаL
+    menuPath: SmartCityPro
+    caption: Персона
+  - className: ЖительL
+    menuPath: SmartCityPro
+    caption: Житель
+  - className: ИнженерL
+    menuPath: SmartCityPro
+    caption: Инженер
+  - className: ЗданиеL
+    menuPath: SmartCityPro
+    caption: Здание

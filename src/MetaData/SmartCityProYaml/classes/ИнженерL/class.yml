@@ -1,0 +1,12 @@
+name: ИнженерL
+stereotype: «listform»
+description: Инженер
+caption: Инженер
+formViews:
+  - name: listview
+    viewName: ИнженерL
+    viewClassName: Инженер
+    dataObjectTypes:
+      - className: Инженер
+        newContainerName: ИнженерE
+        editContainerName: ИнженерE

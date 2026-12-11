@@ -1,0 +1,6 @@
+type: Aggregation
+startClassName: Здание
+startMultiplicity: 1
+endClassName: Помещение
+endMultiplicity: '*'
+storage: Здание

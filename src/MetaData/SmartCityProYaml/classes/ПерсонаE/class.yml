@@ -1,0 +1,8 @@
+name: ПерсонаE
+stereotype: «editform»
+description: Персона
+caption: Персона
+formViews:
+  - name: editview
+    viewName: ПерсонаE
+    viewClassName: Персона

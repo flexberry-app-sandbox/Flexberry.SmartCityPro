@@ -1,0 +1,5 @@
+startClassName: Здание
+startMultiplicity: 1
+endClassName: Заявка
+endMultiplicity: '*'
+storage: Здание

@@ -1,0 +1,16 @@
+name: ПомещениеE
+properties:
+  - name: Номер
+    caption: Номер
+  - name: Этаж
+    caption: Этаж
+  - name: Комнат
+    caption: Комнат
+  - name: Площадь
+    caption: Площадь
+  - name: Тариф
+    caption: Тариф
+  - name: Приватиз
+    caption: Приватиз
+  - name: Статус
+    caption: Статус

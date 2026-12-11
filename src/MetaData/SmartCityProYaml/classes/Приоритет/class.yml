@@ -1,0 +1,17 @@
+name: Приоритет
+stereotype: «enumeration»
+description: Приоритет
+caption: Приоритет
+attributes:
+  - name: Низкий
+    order: 1
+    isNullable: true
+  - name: Средний
+    order: 2
+    isNullable: true
+  - name: Высокий
+    order: 3
+    isNullable: true
+  - name: Аварийный
+    order: 4
+    isNullable: true

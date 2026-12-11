@@ -1,0 +1,8 @@
+name: ЗаявкаE
+stereotype: «editform»
+description: Заявка
+caption: Заявка
+formViews:
+  - name: editview
+    viewName: ЗаявкаE
+    viewClassName: Заявка

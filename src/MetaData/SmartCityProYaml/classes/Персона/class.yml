@@ -1,0 +1,16 @@
+name: Персона
+description: Персона
+caption: Персона
+attributes:
+  - name: ФИО
+    type: string
+    order: 1
+    isNullable: true
+  - name: Телефон
+    type: string
+    order: 2
+    isNullable: true
+  - name: Активен
+    type: bool
+    order: 3
+    isNullable: true

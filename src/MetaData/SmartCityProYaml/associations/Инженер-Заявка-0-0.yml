@@ -1,0 +1,5 @@
+startClassName: Инженер
+startMultiplicity: 1
+endClassName: Заявка
+endMultiplicity: '*'
+storage: Инженер

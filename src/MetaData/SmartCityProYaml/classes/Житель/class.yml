@@ -1,0 +1,16 @@
+name: Житель
+description: Житель
+caption: Житель
+attributes:
+  - name: ДатаЗаезда
+    type: DateTime
+    order: 1
+    isNullable: true
+  - name: Льготник
+    type: bool
+    order: 2
+    isNullable: true
+  - name: Email
+    type: string
+    order: 3
+    isNullable: true
